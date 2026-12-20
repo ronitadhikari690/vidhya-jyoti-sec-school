@@ -17,6 +17,8 @@ import { HeroMedia } from '../components/HeroMedia';
 import { motion } from 'motion/react';
 // @ts-ignore
 import heroBgImage from '../assets/images/regenerated_image_1777723287199.jpg';
+// @ts-ignore
+import homeGroupImage from '../assets/images/regenerated_image_1777713454789.jpg';
 
 export default function Home() {
   const currentDate = format(new Date(), 'EEEE, MMMM do, yyyy');
@@ -294,7 +296,7 @@ export default function Home() {
               <div className="relative">
                 <InlineImageEdit
                   settingKey="homeImage3"
-                  fallbackUrl="/src/assets/images/regenerated_image_1777713454789.jpg"
+                  fallbackUrl={homeGroupImage}
                   className="rounded-3xl shadow-xl w-full aspect-[16/10] object-cover"
                   alt="Vidhya Jyoti School Group"
                 />
